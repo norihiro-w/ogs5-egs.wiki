@@ -57,4 +57,4 @@ mpmetis foo.mesh 8
 partmesh --metis2ogs -np 8 -n foo
 ```
 
-At the end, foo_partitioned_8.msh will be generated. You need to rename it to foo_partitioned.msh for simulations. For mechanical simulations, you need to add "-q" option to partmesh to prepare a partitioned mesh with quadratic nodes. 
+At the end, foo_partitioned_8.msh will be generated. ~~You need to rename it to foo_partitioned.msh for simulations.~~ For mechanical simulations, you need to add "-q" option to partmesh to prepare a partitioned mesh with quadratic nodes. 
